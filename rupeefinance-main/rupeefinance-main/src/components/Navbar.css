@@ -1,0 +1,49 @@
+.navbar{
+  background-color: #ebebeb;
+  height:auto;
+}
+.brandlogo {
+    height: 55px;
+  }
+  
+  .nav-reg,
+  .nav-login {
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+  .nav-item{
+    padding-left: 10px;
+  }
+  .nav-item:hover{
+    padding: 5px;
+    border-radius: 30px;
+    background-color: rgb(0, 102, 255);
+    color: white;
+    
+  }
+  .nav-link:hover{
+    color: white;
+  }
+  .nav-link{
+    font-weight: bolder;
+  }
+  .btn{
+    width: auto;
+    height: 43px;
+    font-weight:bold;
+  }
+  .wapp{
+    border: 2px solid white;
+    height: 50px ;
+    width: 50px;
+    border-radius: 50px;
+    background-color: white;
+    position: fixed;
+    top: 450px;
+    right: -1px;
+    box-shadow: 2px 1px 5px  ;
+  }
+  .app{
+    font-size: xx-large;
+    margin-left: 10px;
+  }
